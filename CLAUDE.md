@@ -1,5 +1,7 @@
 # SMS Forwarder — CLAUDE.md
 
+开工前先执行 [AGENTS.md](AGENTS.md) 的 Git 授权与检查规则。默认只在原主工作树的 `main` 上工作，创建分支和额外 worktree 各需用户明确授权。
+
 ## 项目概述
 
 Android App，监听设备收到的短信验证码，通过 Telegram Bot API 自动转发到指定 Chat ID。
